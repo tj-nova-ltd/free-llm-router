@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "free-llm-pool"
+name = "llm-cooldown-router"
 version = "0.1.0"
 description = "A zero-dependency OpenAI-compatible router for free-tier LLM APIs"
 readme = "README.md"
@@ -26,7 +26,7 @@ Issues = "https://github.com/tj-nova-ltd/free-llm-router/issues"
 
 [project.scripts]
 free-llm-router = "free_llm_router.cli:main"
-free-llm-pool = "free_llm_router.cli:main"
+llm-cooldown-router = "free_llm_router.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

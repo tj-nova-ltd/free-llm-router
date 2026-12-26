@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: pypi
-      url: https://pypi.org/project/free-llm-pool/
+      url: https://pypi.org/project/llm-cooldown-router/
     permissions:
       id-token: write
     steps:
