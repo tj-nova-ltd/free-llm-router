@@ -1,0 +1,10 @@
+services:
+  free-llm-router:
+    build: .
+    ports:
+      - "8787:8787"
+    env_file:
+      - .env
+    environment:
+      ROUTER_API_KEY: ${ROUTER_API_KEY:-}
+    restart: unless-stopped
