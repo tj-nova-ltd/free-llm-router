@@ -1,6 +1,7 @@
 # free-llm-router
 
 [![CI](https://github.com/tj-nova-ltd/free-llm-router/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/free-llm-router/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/llm-cooldown-router.svg)](https://pypi.org/project/llm-cooldown-router/)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
