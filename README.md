@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.png" alt="free-llm-router banner" width="100%" /></p>
+
 # free-llm-router
 
 [![CI](https://github.com/tj-nova-ltd/free-llm-router/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/free-llm-router/actions/workflows/ci.yml)
